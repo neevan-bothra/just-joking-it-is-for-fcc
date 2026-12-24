@@ -1,0 +1,7 @@
+data/records.json
+data/records.json.tmp
+data/connector-state.json
+data/server.log
+data/server-error.log
+node_modules/
+.env
